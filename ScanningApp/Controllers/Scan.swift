@@ -1,5 +1,5 @@
 /*
-See LICENSE folder for this sample’s licensing information.
+See the LICENSE.txt file for this sample’s licensing information.
 
 Abstract:
 Manages the major steps in scanning an object.
@@ -423,7 +423,6 @@ class Scan {
         return false
     }
     
-    /// - Tag: ExtractReferenceObject
     func createReferenceObject(completionHandler creationFinished: @escaping (ARReferenceObject?) -> Void) {
         guard let boundingBox = scannedObject.boundingBox, let origin = scannedObject.origin else {
             print("Error: No bounding box or object origin present.")

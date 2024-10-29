@@ -1,5 +1,5 @@
 /*
-See LICENSE folder for this sample’s licensing information.
+See the LICENSE.txt file for this sample’s licensing information.
 
 Abstract:
 Management of the UI steps for scanning an object in the main view controller.
@@ -18,7 +18,6 @@ extension ViewController {
         case testing
     }
     
-    /// - Tag: ARObjectScanningConfiguration
     // The current state the application is in
     var state: State {
         get {

@@ -1,5 +1,5 @@
 /*
-See LICENSE folder for this sample’s licensing information.
+See the LICENSE.txt file for this sample’s licensing information.
 
 Abstract:
 Convenience extensions on system types used in this project.
@@ -9,15 +9,15 @@ import Foundation
 import ARKit
 
 // Convenience accessors for Asset Catalog named colors.
-extension UIColor {
-    static let appYellow = UIColor(named: "appYellow")!
-    static let appLightYellow = UIColor(named: "appLightYellow")!
-    static let appBrown = UIColor(named: "appBrown")!
-    static let appGreen = UIColor(named: "appGreen")!
-    static let appBlue = UIColor(named: "appBlue")!
-    static let appLightBlue = UIColor(named: "appLightBlue")!
-    static let appGray = UIColor(named: "appGray")!
-}
+//extension UIColor {
+//    static let appYellow = UIColor(named: "appYellow")!
+//    static let appLightYellow = UIColor(named: "appLightYellow")!
+//    static let appBrown = UIColor(named: "appBrown")!
+//    static let appGreen = UIColor(named: "appGreen")!
+//    static let appBlue = UIColor(named: "appBlue")!
+//    static let appLightBlue = UIColor(named: "appLightBlue")!
+//    static let appGray = UIColor(named: "appGray")!
+//}
 
 enum Axis {
     case x
@@ -132,7 +132,9 @@ extension ARSCNView {
 extension SCNNode {
     
     /// Wrapper for SceneKit function to use SIMD vectors and a typed dictionary.
-    open func hitTestWithSegment(from pointA: SIMD3<Float>, to pointB: SIMD3<Float>, options: [SCNHitTestOption: Any]? = nil) -> [SCNHitTestResult] {
+    public func hitTestWithSegment(from pointA: SIMD3<Float>,
+                                   to pointB: SIMD3<Float>,
+                                   options: [SCNHitTestOption: Any]? = nil) -> [SCNHitTestResult] {
         if let options = options {
             var rawOptions = [String: Any]()
             for (key, value) in options {

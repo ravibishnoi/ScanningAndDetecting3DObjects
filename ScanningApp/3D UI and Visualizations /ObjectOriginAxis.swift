@@ -1,5 +1,5 @@
 /*
-See LICENSE folder for this sample’s licensing information.
+See the LICENSE.txt file for this sample’s licensing information.
 
 Abstract:
 An interactive visualization a single x/y/z coordinate axis for use in placing the origin/anchor point of a scanned object.
@@ -14,8 +14,8 @@ class ObjectOriginAxis: SCNNode {
     private var flashTimer: Timer?
     private var flashDuration = 0.1
     
-    // Indicates whether this axis is currently in a highlighted state.
-    // If so, the view displays a white axis.
+    // Whether this axis is currently being highlighted -
+    // then it will be displayed white.
     var isHighlighted: Bool = false {
         didSet {
             let emissionColor = isHighlighted ? UIColor.white : UIColor.black

@@ -1,5 +1,5 @@
 /*
-See LICENSE folder for this sample’s licensing information.
+See the LICENSE.txt file for this sample’s licensing information.
 
 Abstract:
 An interactive visualization of x/y/z coordinate axes for use in placing the origin/anchor point of a scanned object.
